@@ -1,20 +1,48 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Incident Comms Writer — Zion Tech Group</title><meta name="description" content="Draft incident updates for status pages, customers and regulators in minutes with AI templates.">
-<style>body{font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;margin:0;background:#f8fafc;color:#0f172a}header{background:linear-gradient(135deg,#0b1b3a,#14306b);color:#fff;padding:36px 20px;text-align:center}header h1{margin:0 0 8px}header p{color:#cbd5e1}nav a{color:#93c5fd;margin:0 8px;text-decoration:none;font-size:.85rem;font-weight:600}main{max-width:880px;margin:0 auto;padding:28px 20px}.card{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:18px;margin-bottom:16px}button{background:#22c55e;border:0;color:#052e16;padding:10px 20px;border-radius:8px;font-weight:700;cursor:pointer;margin:8px 0}table{width:100%;border-collapse:collapse;margin-top:10px}td,th{padding:7px;border-bottom:1px solid #e2e8f0;text-align:left;font-size:.9rem}th{background:#f1f5f9}footer{text-align:center;color:#64748b;font-size:.8rem;padding:20px}footer a{color:#2563eb}.badge{display:inline-block;background:#eff6ff;color:#1d4ed8;border-radius:999px;padding:2px 10px;font-size:.75rem;font-weight:600}</style></head><body>
-<header><h1>Incident Comms Writer</h1><p>Clear, consistent incident comms in minutes — internal, public and regulatory.</p>
-<nav><a href="https://ziontechgroup.com">Zion Tech Group</a><a href="https://zion-support.github.io/apps/">App Showcase</a><a href="https://github.com/Zion-support/zion-app-network">App Network Hub</a><a href="https://github.com/Zion-support/incident-comms-writer">GitHub</a></nav></header>
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Incident Comms Writer · Draft an incident update | Zion Tech Group</title>
+<meta name="description" content="Prepare three drafts from the same confirmed facts. Keep customer details out of the text. Review each version before use. Nothing is sent.">
+<link rel="canonical" href="https://ziontechgroup.com/incident-comms-writer/">
+<link rel="alternate" hreflang="en" href="https://ziontechgroup.com/incident-comms-writer/">
+<link rel="alternate" hreflang="pt-BR" href="https://ziontechgroup.com/incident-comms-writer/pt/">
+<link rel="alternate" hreflang="es" href="https://ziontechgroup.com/incident-comms-writer/es/">
+<link rel="alternate" hreflang="fr" href="https://ziontechgroup.com/incident-comms-writer/fr/">
+<link rel="alternate" hreflang="de" href="https://ziontechgroup.com/incident-comms-writer/de/">
+<link rel="alternate" hreflang="x-default" href="https://ziontechgroup.com/incident-comms-writer/">
+<link rel="stylesheet" href="./tool.css"><script defer src="./tool.js"></script>
+</head><body>
+<a class="skip" href="#draft">Skip to the tool</a>
+<header><a href="https://ziontechgroup.com/en/">Zion Tech Group</a><nav aria-label="English"><a href="https://ziontechgroup.com/incident-comms-writer/" hreflang="en" lang="en" aria-current="page">English</a> <a href="https://ziontechgroup.com/incident-comms-writer/pt/" hreflang="pt-BR" lang="pt-BR">Português</a> <a href="https://ziontechgroup.com/incident-comms-writer/es/" hreflang="es" lang="es">Español</a> <a href="https://ziontechgroup.com/incident-comms-writer/fr/" hreflang="fr" lang="fr">Français</a> <a href="https://ziontechgroup.com/incident-comms-writer/de/" hreflang="de" lang="de">Deutsch</a></nav></header>
 <main>
-<div class="card"><span class="badge">SRE</span><h2>Interactive demo</h2>
-<p>Sample data below — click the button to run the analysis.</p>
-<button onclick="run()">Draft updates</button><div id="out"></div></div>
-<div class="card"><h2>About</h2><p>Draft incident updates for status pages, customers and regulators in minutes with AI templates.</p><ul><li>Severity-aware templates (SEV1–SEV4)</li><li>Public status, customer email and regulator variants</li><li>Timeline auto-fill from incident data</li></ul>
-<p>Need this customized or integrated? <a href="https://ziontechgroup.com/discovery/">Book a free Discovery Call</a>.</p></div>
-<div class="card"><h2>Related apps in the network</h2><ul><li><a href="https://zion-support.github.io/uptime-status-hub/">Uptime Status Hub</a></li><li><a href="https://zion-support.github.io/zion-ai-status-comms/">Zion AI Status Comms</a></li><li><a href="https://zion-support.github.io/postmortem-generator/">Postmortem Generator</a></li><li><a href="https://zion-support.github.io/apps/">Full App Showcase →</a></li></ul></div>
+<p class="kicker">Service desk / Incident Comms Writer</p>
+<h1>Draft an incident update</h1>
+<p>Prepare three drafts from the same confirmed facts. Keep customer details out of the text. Review each version before use. Nothing is sent.</p>
+<form method="dialog" id="draft" autocomplete="off" tabindex="-1">
+<noscript>Enable JavaScript to run this tool.</noscript>
+<div class="fields">
+<label>Service<input name="service" type="text" maxlength="180" pattern=".*\S.*" value="Customer portal" required></label>
+<label>Confirmed impact<input name="impact" type="text" maxlength="180" pattern=".*\S.*" value="Some users cannot sign in." required></label>
+<label>First observed (UTC)<input name="first" type="time"  value="14:05" required></label>
+<label>Next update (UTC)<input name="next" type="time"  value="14:35" required></label>
+<label>Current status<select name="state"><option selected>Investigating</option><option>Monitoring</option></select></label>
+<label>Severity<select name="severity"><option>SEV1</option><option selected>SEV2</option><option>SEV3</option><option>SEV4</option></select></label>
+</div>
+<p class="note">Use the sample values or replace them. Changes stay in this tab. Switching languages restores the example.</p>
+<button type="submit">Create drafts</button>
+<div id="out" class="result" role="status" aria-live="polite" tabindex="-1"></div>
+</form>
+
+<h2>Related tools</h2>
+<nav class="tools" aria-label="Related tools"><a href="https://ziontechgroup.com/zion-ai-ticket-sentinel/">Ticket triage</a>
+<a href="https://ziontechgroup.com/agent-sla-monitor/">Check service targets</a>
+<a href="https://ziontechgroup.com/apps-network/">Other Zion apps</a></nav>
+<p>Start with free online Discovery to review how your team records response times, exceptions and next steps.</p>
+<nav><a href="https://ziontechgroup.com/en/discovery/#dq">Free online Discovery</a> <a href="https://ziontechgroup.com/apps/">App directory</a> <a href="https://ziontechgroup.com/en/plans/">Plans and pricing (English)</a></nav>
+<details><summary>Other Zion apps</summary><nav><a href="https://ziontechgroup.com/uptime-status-hub/">Uptime Status Hub</a>
+<a href="https://ziontechgroup.com/zion-ai-status-comms/">Zion AI Status Comms</a>
+<a href="https://ziontechgroup.com/postmortem-generator/">Postmortem Generator</a></nav></details>
 </main>
-<footer>Part of the <a href="https://zion-support.github.io/apps/">Zion AI App Network</a> · <a href="https://ziontechgroup.com">ziontechgroup.com</a> · <a href="https://github.com/Zion-support/zion-app-network">Master directory</a></footer>
-<script>
-const data=[["Status page","Investigating elevated API errors (SEV2) since 14:05 UTC. Next update in 30 min."],["Customer email","We are aware of intermittent errors affecting the API. Mitigation deployed; monitoring."],["Regulator note","Incident INC-2319: partial service degradation, no data loss, scope and timeline attached."]];
-function run(){let h='<table><tr><th>Variant</th><th>Draft preview</th></tr>';for(const r of data){h+='<tr>'+r.map(c=>'<td>'+c+'</td>').join('')+'</tr>';}document.getElementById('out').innerHTML=h+'</table>';}
-run();
-</script></body></html>
+<footer>© 2026 Zion Tech Group <a href="https://github.com/Zion-support/incident-comms-writer">Source code</a></footer>
+<script type="application/json" id="words">["Prepare three drafts from the same confirmed facts. Keep customer details out of the text. Review each version before use. Nothing is sent.", "Service", "Customer portal", "Confirmed impact", "Some users cannot sign in.", "First observed (UTC)", "Next update (UTC)", "Current status", "Investigating", "Monitoring", "Create drafts", "Status page", "Customer email", "Internal review for a regulator", "Service update", "First observed", "Next update", "We will share an update at the time shown, even if the issue is still open.", "Verify the scope, dates, evidence and reporting duties with the responsible reviewer. Do not infer whether data was affected.", "Severity"]</script>
+</body></html>
